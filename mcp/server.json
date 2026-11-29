@@ -23,17 +23,17 @@
       "environmentVariables": [
         {
           "name": "STELLAR_NETWORK",
-          "description": "Stellar network (testnet or mainnet)",
+          "description": "Stellar network (mainnet or testnet)",
           "isRequired": false,
           "isSecret": false,
-          "default": "testnet"
+          "default": "mainnet"
         },
         {
           "name": "STELLAR_CONTRACT_ID",
           "description": "Deployed AgentPassport contract ID (C...)",
           "isRequired": true,
           "isSecret": false,
-          "default": "CAYIR5ON6NDKCQ2KLPFHDJTNKEQHSTJP3ZBMRVV4QPEEAI5ZGLN4A7VQ"
+          "default": "CDT4O4DMGV7HVYU2FN53SQRARY6QRQQT5OGLYACOMQFIYB6S6LMOWLDV"
         },
         {
           "name": "STELLAR_RPC_URL",

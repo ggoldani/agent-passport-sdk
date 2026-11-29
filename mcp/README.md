@@ -21,8 +21,8 @@ Configure your MCP client:
       "command": "npx",
       "args": ["@ggoldani/agent-passport-mcp"],
       "env": {
-        "STELLAR_NETWORK": "testnet",
-        "STELLAR_CONTRACT_ID": "CD2ZS3ADHBJZ6ISEZQ5QA6DMAC264Z6AMYCMP6RF37BVUQK3UGMBGVAA",
+        "STELLAR_NETWORK": "mainnet",
+        "STELLAR_CONTRACT_ID": "CDT4O4DMGV7HVYU2FN53SQRARY6QRQQT5OGLYACOMQFIYB6S6LMOWLDV",
         "AGENTPASSPORT_API_URL": "https://agent-passport.xyz"
       }
     }
@@ -39,8 +39,8 @@ Configure your MCP client:
       "command": "npx",
       "args": ["@ggoldani/agent-passport-mcp"],
       "env": {
-        "STELLAR_NETWORK": "testnet",
-        "STELLAR_CONTRACT_ID": "CD2ZS3ADHBJZ6ISEZQ5QA6DMAC264Z6AMYCMP6RF37BVUQK3UGMBGVAA",
+        "STELLAR_NETWORK": "mainnet",
+        "STELLAR_CONTRACT_ID": "CDT4O4DMGV7HVYU2FN53SQRARY6QRQQT5OGLYACOMQFIYB6S6LMOWLDV",
         "STELLAR_SECRET_KEY": "S...",
         "AGENTPASSPORT_API_URL": "https://agent-passport.xyz"
       }
@@ -53,7 +53,7 @@ Configure your MCP client:
 
 | Variable | Required | Default | Purpose |
 |----------|----------|---------|---------|
-| `STELLAR_NETWORK` | No | `testnet` | Stellar network |
+| `STELLAR_NETWORK` | No | `mainnet` | Stellar network |
 | `STELLAR_CONTRACT_ID` | Yes | — | Deployed contract ID |
 | `STELLAR_RPC_URL` | No | Network default | Soroban RPC URL |
 | `STELLAR_SECRET_KEY` | No | — | For write operations |

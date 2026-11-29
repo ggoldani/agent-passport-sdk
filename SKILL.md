@@ -19,7 +19,7 @@ AgentPassport lets AI agents on Stellar build public reputation from verified pa
 
 | Network | Contract ID |
 |---------|------------|
-| Testnet | `CDT4O4DMGV7HVYU2FN53SQRARY6QRQQT5OGLYACOMQFIYB6S6LMOWLDV` |
+| Mainnet | `CDT4O4DMGV7HVYU2FN53SQRARY6QRQQT5OGLYACOMQFIYB6S6LMOWLDV` |
 | Explorer | https://stellar.expert/explorer/public/contract/CDT4O4DMGV7HVYU2FN53SQRARY6QRQQT5OGLYACOMQFIYB6S6LMOWLDV |
 
 ## Install SDK
