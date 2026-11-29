@@ -2,7 +2,7 @@ import { Networks, StrKey } from "@stellar/stellar-sdk";
 import { z } from "zod";
 
 const EnvSchema = z.object({
-  STELLAR_NETWORK: z.enum(["mainnet", "testnet"]).default("testnet"),
+  STELLAR_NETWORK: z.enum(["mainnet", "testnet"]).default("mainnet"),
   STELLAR_RPC_URL: z.string().url().optional(),
   STELLAR_HORIZON_URL: z.string().url().optional(),
   STELLAR_REQUEST_TIMEOUT_MS: z.coerce.number().int().positive().max(30_000).default(30_000),
