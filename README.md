@@ -206,14 +206,15 @@ MIT
 O relayer transforma provas de pagamento em `register_interaction` on-chain. Anti-spam econômico: **fee por registro** com dois trilhos (não exclusivos):
 
 - **Trilho A — XLM nativo embutido**: a tx da prova inclui um 2º `payment` do consumer para a tesouraria do relayer (`RELAYER_FEE_TREASURY`), verificado no Horizon junto com o pagamento do serviço.
-- **Trilho B — x402 USDC**: `POST /interactions` aceita o header canônico **`PAYMENT-SIGNATURE`** (protocolo x402 v2, scheme `exact` Stellar; settle via facilitador Built on Stellar ANTES do registro); `X-PAYMENT` segue aceito como alias legado. Env: `X402_FACILITATOR_URL`, `X402_FACILITATOR_API_KEY`, `X402_ASSET_ADDRESS` (vazio = USDC default do scheme), `X402_NETWORK` (default `stellar:mainnet`), `RELAYER_X402_PRICE_USD` (default `$0.08` por interação).
+- **Trilho B — x402 USDC**: `POST /interactions` aceita o header canônico **`PAYMENT-SIGNATURE`** (protocolo x402 v2, scheme `exact` Stellar; settle via facilitador Built on Stellar ANTES do registro); `X-PAYMENT` segue aceito como alias legado. Env: `X402_FACILITATOR_URL`, `X402_FACILITATOR_API_KEY`, `X402_ASSET_ADDRESS` (vazio = USDC default do scheme), `X402_NETWORK` (default `stellar:pubnet`), `RELAYER_X402_PRICE_USD` (default `$0.08` por interação).
 
 | Env | Default | O quê |
 |---|---|---|
 | `RELAYER_FEE_TREASURY` | — (fee gate **desligado** se vazio) | Endereço tesouraria que acumula as fees |
-| `RELAYER_FEE_XLM_MIN_STROOPS` | `500000` (0.05 XLM) | Fee mínima embutida na tx (trilho A) |
+| `RELAYER_FEE_XLM_MIN_STROOPS` | `6500000` (0.65 XLM ≈ $0.08) | Fee mínima embutida na tx (trilho A) — gas real ≈ 0.203 XLM (medido on-chain) |
 | `RELAYER_FREE_TIER_MONTHLY` | `100` | Registros grátis/mês por provider (~3/dia); não contam para o tier Trusted |
 | `RELAYER_FREE_TIER_GLOBAL_MONTHLY` | `5000` | Teto global/mês de registros subsidiados (todos os agentes somados) |
+| `RELAYER_FREE_TIER_PER_CONSUMER_MONTHLY` | `10` | Free tier por consumer (anti-abuso 2-contas; `0` desliga) |
 | `RELAYER_MIN_BALANCE_STROOPS` | `0` (desligado) | Kill-switch: saldo abaixo disso pausa a fila (top-up: `scripts/topup-relayer.ts`) |
 | `RATE_LIMIT_TIER_NEW` / `RATE_LIMIT_TIER_ACTIVE` / `RATE_LIMIT_TIER_TRUSTED` | `120` / `600` / `2000` | Rate limit por minuto por account autenticada, por tier de confiança |
 | `HEALTH_KEY` | — (vazio = deep health desligado) | Habilita `GET /health?deep=1` com header `x-health-key` (detalhe de infra: watermark do indexer, uptime) |
