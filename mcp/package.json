@@ -1,7 +1,7 @@
 {
   "name": "@ggoldani/agent-passport-mcp",
-  "version": "0.2.0",
-  "description": "MCP server for AgentPassport trust registry — 17 contract tools + 7 REST API bridge tools",
+  "version": "0.2.2",
+  "description": "MCP server for AgentPassport trust registry \u2014 17 contract tools + 7 REST API bridge tools",
   "type": "module",
   "main": "build/index.js",
   "bin": {

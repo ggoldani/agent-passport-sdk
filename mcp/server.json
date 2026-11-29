@@ -7,15 +7,15 @@
   "repository": {
     "url": "https://github.com/ggoldani/agent-passport-sdk",
     "source": "github",
-    "subfolder": "tools/agent-passport-mcp"
+    "subfolder": "mcp"
   },
-  "version": "0.2.0",
+  "version": "0.2.2",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@ggoldani/agent-passport-mcp",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -43,7 +43,7 @@
         },
         {
           "name": "STELLAR_SECRET_KEY",
-          "description": "Stellar secret key (S...) — only for write/admin operations; leave unset for read-only",
+          "description": "Stellar secret key (S...) \u2014 only for write/admin operations; leave unset for read-only",
           "isRequired": false,
           "isSecret": true
         },

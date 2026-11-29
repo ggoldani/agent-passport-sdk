@@ -1,6 +1,6 @@
 # @ggoldani/agent-passport-sdk
 
-TypeScript SDK for the [Agent Passport](https://github.com/ggoldani/agent-passport-sdk trust registry on Stellar/Soroban. Provides typed read/write access to the smart contract with pluggable transports.
+TypeScript SDK for the [Agent Passport](https://github.com/ggoldani/agent-passport) trust registry on Stellar/Soroban. Provides typed read/write access to the smart contract with pluggable transports.
 
 ## Install
 
@@ -22,7 +22,7 @@ const transport = new SorobanRpcTransport({
 })
 
 const client = new AgentPassportClient({
-  contractId: "CD2ZS3ADHBJZ6ISEZQ5QA6DMAC264Z6AMYCMP6RF37BVUQK3UGMBGVAA",
+  contractId: "CDT4O4DMGV7HVYU2FN53SQRARY6QRQQT5OGLYACOMQFIYB6S6LMOWLDV",
   transport,
 })
 
@@ -42,7 +42,7 @@ const transport = new TrustApiTransport({
 })
 
 const client = new AgentPassportClient({
-  contractId: "CD2ZS3ADHBJZ6ISEZQ5QA6DMAC264Z6AMYCMP6RF37BVUQK3UGMBGVAA",
+  contractId: "CDT4O4DMGV7HVYU2FN53SQRARY6QRQQT5OGLYACOMQFIYB6S6LMOWLDV",
   transport,
 })
 
